@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Life Lesson | Portfolio</title>
+  <meta name="description" content="I design elegant, high-performing digital experiences that merge strategy, aesthetics, and technology.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Full-Screen Interactive Sequence Background Canvas -->
+  <div class="bg-canvas-wrapper">
+    <canvas id="bg-canvas"></canvas>
+    <div class="bg-canvas-overlay"></div>
+  </div>
+
+  <!-- Ambient Light Glow Background -->
+  <div class="ambient-bg">
+    <div class="glow-orb glow-orb-1"></div>
+    <div class="glow-orb glow-orb-2"></div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="brand-logo" id="brand-logo">
+        LL<span></span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#my-only">My Only</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn-secondary">
+        Let's Talk
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+      </a>
+
+      <button class="mobile-menu-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      
+      <!-- Hero Left Text Content -->
+      <div class="hero-content">
+        <div class="badge">
+          <span class="badge-dot"></span>
+          Digital Experiences That Inspire
+        </div>
+        
+        <h1 class="hero-title text-gradient">
+          Life<br>Lesson
+        </h1>
+
+        <p class="hero-description">
+          I design elegant, high-performing digital experiences that merge strategy, aesthetics, and modern web technology.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">
+            View My Work
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </a>
+          
+          <a href="#contact" class="btn btn-secondary" id="download-resume-btn">
+            Download Resume
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
+          </a>
+        </div>
+        <a href="#contact" class="hero-freelance-tag">
+          <span class="badge-dot"></span>
+          Available For Freelance Projects ↗
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Metrics Grid Section -->
+  <section class="metrics-section">
+    <div class="container">
+      <div class="metrics-grid">
+        <div class="metric-item">
+          <div class="metric-number" data-target="3">3+</div>
+          <div class="metric-label">Years Experience</div>
+        </div>
+
+        <div class="metric-item">
+          <div class="metric-number" data-target="15">15+</div>
+          <div class="metric-label">Projects Completed</div>
+        </div>
+
+        <div class="metric-item">
+          <div class="metric-number" data-target="10">10+</div>
+          <div class="metric-label">Happy Clients</div>
+        </div>
+
+        <div class="metric-item">
+          <div class="metric-number" data-target="7">7+</div>
+          <div class="metric-label">Countries Worked With</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Work Section -->
+  <section class="work-section" id="work">
+    <div class="container">
+      
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-tag">Featured Work</span>
+          <h2 class="section-title">Selected Projects</h2>
+        </div>
+        <div style="display: flex; align-items: center; gap: 16px;">
+          <button class="btn btn-secondary" id="open-add-project-btn" style="padding: 8px 18px; font-size: 0.8rem; border-color: rgba(255,255,255,0.2);">
+            + Add Project
+          </button>
+          <a href="#contact" class="section-link">
+            Explore All Projects
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="work-grid">
+        
+        <!-- Project 1 -->
+        <div class="work-card" data-project="1">
+          <div class="work-card-thumb">
+            <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="#0f1118"/>
+              <rect x="20" y="20" width="360" height="210" rx="8" fill="#161925" stroke="rgba(255,255,255,0.08)"/>
+              <!-- Mock Dashboard UI -->
+              <rect x="40" y="40" width="120" height="60" rx="6" fill="#202436"/>
+              <text x="50" y="65" fill="#62687d" font-size="10" font-weight="600">Total Balance</text>
+              <text x="50" y="85" fill="#ffffff" font-size="16" font-weight="800">$24,860.50</text>
+              
+              <rect x="170" y="40" width="190" height="170" rx="6" fill="#202436"/>
+              <path d="M190 180 L220 140 L250 160 L290 100 L340 120" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="290" cy="100" r="4" fill="#3b82f6"/>
+              
+              <rect x="40" y="110" width="120" height="100" rx="6" fill="#202436"/>
+              <rect x="50" y="125" width="80" height="8" rx="4" fill="rgba(255,255,255,0.1)"/>
+              <rect x="50" y="145" width="100" height="8" rx="4" fill="rgba(255,255,255,0.1)"/>
+              <rect x="50" y="165" width="60" height="8" rx="4" fill="rgba(255,255,255,0.1)"/>
+            </svg>
+          </div>
+          <div class="work-card-body">
+            <div class="work-card-info">
+              <h3 class="work-card-title">Finance Dashboard</h3>
+              <div class="work-card-tags">
+                <span class="tag-pill">UI/UX DESIGN</span>
+                <span class="tag-pill">•</span>
+                <span class="tag-pill">WEB APPLICATION</span>
+              </div>
+            </div>
+            <div class="work-card-footer">
+              <span class="tag-pill">View Case Study</span>
+              <div class="work-card-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="work-card" data-project="2">
+          <div class="work-card-thumb">
+            <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="#0b0d14"/>
+              <!-- 3D Mesh Gradient Sphere Simulation -->
+              <circle cx="200" cy="125" r="75" fill="url(#grad-sphere)"/>
+              <path d="M150 125 C150 75, 250 75, 250 125 C250 175, 150 175, 150 125 Z" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+              <defs>
+                <radialGradient id="grad-sphere" cx="40%" cy="30%" r="70%">
+                  <stop offset="0%" stop-color="#ffffff"/>
+                  <stop offset="50%" stop-color="#6366f1"/>
+                  <stop offset="100%" stop-color="#0b0d14"/>
+                </radialGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="work-card-body">
+            <div class="work-card-info">
+              <h3 class="work-card-title">Elevate Your Brand</h3>
+              <div class="work-card-tags">
+                <span class="tag-pill">WEBSITE DESIGN</span>
+                <span class="tag-pill">•</span>
+                <span class="tag-pill">BRANDING</span>
+              </div>
+            </div>
+            <div class="work-card-footer">
+              <span class="tag-pill">View Case Study</span>
+              <div class="work-card-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="work-card" data-project="3">
+          <div class="work-card-thumb">
+            <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="#0f1015"/>
+              <!-- Smartphone Frame Mockup -->
+              <rect x="140" y="20" width="120" height="210" rx="16" fill="#1c1f2e" stroke="rgba(255,255,255,0.15)" stroke-width="2"/>
+              <circle cx="200" cy="95" r="35" fill="none" stroke="#10b981" stroke-width="6" stroke-dasharray="220" stroke-dashoffset="60"/>
+              <text x="200" y="100" fill="#ffffff" font-size="14" font-weight="800" text-anchor="middle">72%</text>
+              <text x="200" y="115" fill="#62687d" font-size="7" font-weight="600" text-anchor="middle">Daily Goal</text>
+              <rect x="155" y="150" width="90" height="8" rx="4" fill="rgba(255,255,255,0.15)"/>
+              <rect x="155" y="165" width="70" height="8" rx="4" fill="rgba(255,255,255,0.1)"/>
+            </svg>
+          </div>
+          <div class="work-card-body">
+            <div class="work-card-info">
+              <h3 class="work-card-title">Wellness Companion</h3>
+              <div class="work-card-tags">
+                <span class="tag-pill">MOBILE APP DESIGN</span>
+                <span class="tag-pill">•</span>
+                <span class="tag-pill">HEALTH & LIFESTYLE</span>
+              </div>
+            </div>
+            <div class="work-card-footer">
+              <span class="tag-pill">View Case Study</span>
+              <div class="work-card-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Capabilities & Tools/Certifications Section -->
+  <section class="dual-section" id="capabilities">
+    <div class="container dual-grid">
+      
+      <!-- Core Capabilities Column -->
+      <div class="dual-column">
+        <h3 class="column-header">Core Capabilities</h3>
+        
+        <div class="capabilities-grid">
+          
+          <div class="capability-item">
+            <div class="capability-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+            </div>
+            <h4 class="capability-name">UI/UX Design</h4>
+            <p class="capability-desc">Crafting intuitive, user-centered interfaces that drive engagement and delight.</p>
+          </div>
+
+          <div class="capability-item">
+            <div class="capability-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            </div>
+            <h4 class="capability-name">Web Design</h4>
+            <p class="capability-desc">Designing responsive, modern websites that communicate brand and purpose.</p>
+          </div>
+
+          <div class="capability-item">
+            <div class="capability-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <h4 class="capability-name">Branding</h4>
+            <p class="capability-desc">Building visual identities that connect, inspire, and leave a lasting impression.</p>
+          </div>
+
+          <div class="capability-item">
+            <div class="capability-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 14l5-5-5-5"></path><path d="M4 20v-7a4 4 0 0 1 4-4h12"></path></svg>
+            </div>
+            <h4 class="capability-name">Interaction Design</h4>
+            <p class="capability-desc">Creating smooth, meaningful interactions that enhance the user experience.</p>
+          </div>
+
+          <div class="capability-item">
+            <div class="capability-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+            </div>
+            <h4 class="capability-name">Design Systems</h4>
+            <p class="capability-desc">Building scalable design systems that ensure consistency and efficiency.</p>
+          </div>
+
+          <div class="capability-item">
+            <div class="capability-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <h4 class="capability-name">Prototyping</h4>
+            <p class="capability-desc">Turning ideas into interactive prototypes to validate and accelerate solutions.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Tools & Certifications Column -->
+      <div class="dual-column">
+        <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 16px; border-bottom: 1px solid var(--border-color);">
+          <h3 class="column-header" style="border-bottom: none; padding-bottom: 0;">Tools & Technologies</h3>
+          <button class="btn btn-secondary" id="open-add-tool-btn" style="padding: 6px 14px; font-size: 0.75rem;">+ Add Tool</button>
+        </div>
+        
+        <div class="tools-grid">
+          <div class="tool-card">
+            <div class="tool-icon">❖</div>
+            <span class="tool-name">Figma</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon">Ps</div>
+            <span class="tool-name">Photoshop</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon">Ai</div>
+            <span class="tool-name">Illustrator</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon">W</div>
+            <span class="tool-name">Webflow</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon">F</div>
+            <span class="tool-name">Framer</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon">S</div>
+            <span class="tool-name">Spline</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon">Ae</div>
+            <span class="tool-name">After Effects</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon">N</div>
+            <span class="tool-name">Notion</span>
+          </div>
+        </div>
+
+        <h3 class="column-header" style="margin-top: 16px;">Certifications & Education</h3>
+
+        <div class="education-list">
+          <div class="edu-item">
+            <div class="edu-icon">G</div>
+            <div class="edu-details">
+              <h4 class="edu-title">Google UX Design Professional Certificate</h4>
+              <span class="edu-meta">Coursera • 2022</span>
+            </div>
+          </div>
+
+          <div class="edu-item">
+            <div class="edu-icon">🎓</div>
+            <div class="edu-details">
+              <h4 class="edu-title">Bachelor of Design (B.Des.)</h4>
+              <span class="edu-meta">University of California, Los Angeles • 2018</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- My Design Process Section -->
+  <section class="process-section" id="process">
+    <div class="container">
+      
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-tag">Methodology</span>
+          <h2 class="section-title">My Design Process</h2>
+        </div>
+      </div>
+
+      <div class="process-grid">
+        
+        <div class="process-card">
+          <span class="process-number">01</span>
+          <h3 class="process-title">Discover</h3>
+          <p class="process-desc">Understanding goals, users, and the problem space in depth.</p>
+          <div class="process-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </div>
+        </div>
+
+        <div class="process-card">
+          <span class="process-number">02</span>
+          <h3 class="process-title">Define</h3>
+          <p class="process-desc">Research, analyze, and turn insights into clear direction.</p>
+          <div class="process-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          </div>
+        </div>
+
+        <div class="process-card">
+          <span class="process-number">03</span>
+          <h3 class="process-title">Design</h3>
+          <p class="process-desc">Designing intuitive interfaces with clarity and purpose.</p>
+          <div class="process-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+          </div>
+        </div>
+
+        <div class="process-card">
+          <span class="process-number">04</span>
+          <h3 class="process-title">Develop</h3>
+          <p class="process-desc">Collaborating with developers to bring ideas to life.</p>
+          <div class="process-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+          </div>
+        </div>
+
+        <div class="process-card">
+          <span class="process-number">05</span>
+          <h3 class="process-title">Deliver</h3>
+          <p class="process-desc">Testing, refining, and launching seamless digital experiences.</p>
+          <div class="process-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path></svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- My Only Highlights Section -->
+  <section class="my-only-section" id="my-only">
+    <div class="container">
+      
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-tag">Exclusive Highlights</span>
+          <h2 class="section-title">My Only</h2>
+        </div>
+      </div>
+
+      <div class="my-only-grid">
+        
+        <!-- 01 MOVIE CARD -->
+        <div class="my-only-card">
+          <div class="my-only-card-header">
+            <span class="my-only-badge">01</span>
+            <div class="my-only-icon">🎬</div>
+          </div>
+          <h3 class="my-only-card-title">Movie</h3>
+          
+          <div class="sub-tabs">
+            <button class="sub-tab-btn active" onclick="switchSubTab(this, 'movie-watched')">Watched</button>
+            <button class="sub-tab-btn" onclick="switchSubTab(this, 'movie-wishlist')">Wishlist</button>
+          </div>
+
+          <div id="movie-watched" class="sub-tab-content active">
+            <ul class="sub-list">
+              <li>🍿 Interstellar</li>
+              <li>🍿 Oppenheimer</li>
+              <li>🍿 Blade Runner 2049</li>
+              <li>🍿 The Dark Knight</li>
+            </ul>
+          </div>
+
+          <div id="movie-wishlist" class="sub-tab-content">
+            <ul class="sub-list">
+              <li>✨ Dune: Part Two</li>
+              <li>✨ Inception (IMAX)</li>
+              <li>✨ Cyberpunk Edgerunners</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 02 BOOKS CARD -->
+        <div class="my-only-card">
+          <div class="my-only-card-header">
+            <span class="my-only-badge">02</span>
+            <div class="my-only-icon">📚</div>
+          </div>
+          <h3 class="my-only-card-title">Books</h3>
+
+          <div class="sub-tabs">
+            <button class="sub-tab-btn active" onclick="switchSubTab(this, 'books-reading')">Reading</button>
+            <button class="sub-tab-btn" onclick="switchSubTab(this, 'books-wishlist')">Wishlist</button>
+          </div>
+
+          <div id="books-reading" class="sub-tab-content active">
+            <ul class="sub-list">
+              <li>📖 Atomic Habits — James Clear</li>
+              <li>📖 Deep Work — Cal Newport</li>
+              <li>📖 Steal Like an Artist</li>
+            </ul>
+          </div>
+
+          <div id="books-wishlist" class="sub-tab-content">
+            <ul class="sub-list">
+              <li>🔖 Design of Everyday Things</li>
+              <li>🔖 Zero to One — Peter Thiel</li>
+              <li>🔖 Psychology of Money</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 03 OTHERS CARD -->
+        <div class="my-only-card">
+          <div class="my-only-card-header">
+            <span class="my-only-badge">03</span>
+            <div class="my-only-icon">✨</div>
+          </div>
+          <h3 class="my-only-card-title">Others</h3>
+
+          <div class="sub-tabs">
+            <button class="sub-tab-btn active" onclick="switchSubTab(this, 'others-hobbies')">Hobbies</button>
+            <button class="sub-tab-btn" onclick="switchSubTab(this, 'others-interests')">Interests</button>
+          </div>
+
+          <div id="others-hobbies" class="sub-tab-content active">
+            <ul class="sub-list">
+              <li>📷 Urban & Street Photography</li>
+              <li>🎨 UI/UX Motion Experiments</li>
+              <li>🎧 Lo-Fi Sound Design</li>
+            </ul>
+          </div>
+
+          <div id="others-interests" class="sub-tab-content">
+            <ul class="sub-list">
+              <li>🚀 AI & Autonomous Agents</li>
+              <li>🌌 Minimalist Architecture</li>
+              <li>🏎 Cyberpunk Aesthetics</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA & Footer Section -->
+  <footer class="cta-section" id="contact">
+    <div class="container">
+      <div class="cta-banner">
+        
+        <h2 class="cta-title">
+          Let's Create Something Extraordinary
+        </h2>
+
+        <div class="cta-content-grid">
+          
+          <div class="cta-left-text">
+            <p style="margin-bottom: 24px;">I'm currently available for freelance projects and full-time collaborations.</p>
+            <a href="mailto:mehedi612111@gmail.com" class="btn btn-primary">
+              Let's Work Together
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+          </div>
+
+          <div class="cta-contact-info">
+            <a href="mailto:mehedi612111@gmail.com" id="copy-email-btn" class="contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              mehedi612111@gmail.com (Click to Copy)
+            </a>
+            
+            <a href="tel:+8801889404429" class="contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              +880 1889-404429
+            </a>
+
+            <div class="contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              Rajshahi, Bangladesh
+            </div>
+          </div>
+
+        </div>
+
+        <div class="footer-bottom">
+          <div>© 2026 Mehedi. All Rights Reserved.</div>
+          
+          <div class="social-links">
+            <span style="margin-right: 8px;">Let's Connect:</span>
+            <a href="#" class="social-link">LinkedIn</a>
+            <a href="#" class="social-link">Behance</a>
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">GitHub</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal Popup -->
+  <div class="modal-backdrop" id="project-modal">
+    <div class="modal-content">
+      <button class="modal-close-btn" aria-label="Close modal">✕</button>
+      <span class="badge" id="modal-category" style="margin-bottom: 12px;">Category</span>
+      <h3 class="modal-title" id="modal-title" style="font-size: 1.8rem; font-family: var(--font-heading); margin-bottom: 16px;">Project Title</h3>
+      <p id="modal-desc" style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 24px;">Project description...</p>
+      
+      <div style="display: flex; gap: 12px;">
+        <button class="btn btn-primary" onclick="alert('Launching Live Demo Preview...')">Live Preview ↗</button>
+        <button class="btn btn-secondary" onclick="document.getElementById('project-modal').classList.remove('active')">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add Project Modal Popup -->
+  <div class="modal-backdrop" id="add-project-modal">
+    <div class="modal-content">
+      <button class="modal-close-btn" onclick="document.getElementById('add-project-modal').classList.remove('active')">✕</button>
+      <h3 style="font-size: 1.5rem; font-family: var(--font-heading); margin-bottom: 20px;">Add New Project</h3>
+      <form id="add-project-form" style="display: flex; flex-direction: column; gap: 16px;">
+        <div>
+          <label style="display: block; font-size: 0.8rem; text-transform: uppercase; color: var(--text-secondary); margin-bottom: 6px;">Project Title</label>
+          <input type="text" id="new-proj-title" required placeholder="e.g. E-Commerce Redesign" class="form-input">
+        </div>
+        <div>
+          <label style="display: block; font-size: 0.8rem; text-transform: uppercase; color: var(--text-secondary); margin-bottom: 6px;">Category / Tags</label>
+          <input type="text" id="new-proj-tags" required placeholder="e.g. UI/UX DESIGN • WEB APPLICATION" class="form-input">
+        </div>
+        <div>
+          <label style="display: block; font-size: 0.8rem; text-transform: uppercase; color: var(--text-secondary); margin-bottom: 6px;">Description</label>
+          <textarea id="new-proj-desc" required rows="3" placeholder="Brief summary of the project..." class="form-input" style="resize: vertical;"></textarea>
+        </div>
+        <div style="display: flex; justify-content: flex-end; gap: 12px; margin-top: 10px;">
+          <button type="button" class="btn btn-secondary" onclick="document.getElementById('add-project-modal').classList.remove('active')">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save & Add Project</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Add Tool Modal Popup -->
+  <div class="modal-backdrop" id="add-tool-modal">
+    <div class="modal-content" style="max-width: 450px;">
+      <button class="modal-close-btn" onclick="document.getElementById('add-tool-modal').classList.remove('active')">✕</button>
+      <h3 style="font-size: 1.5rem; font-family: var(--font-heading); margin-bottom: 20px;">Add Tool or Tech</h3>
+      <form id="add-tool-form" style="display: flex; flex-direction: column; gap: 16px;">
+        <div>
+          <label style="display: block; font-size: 0.8rem; text-transform: uppercase; color: var(--text-secondary); margin-bottom: 6px;">Tool Name</label>
+          <input type="text" id="new-tool-name" required placeholder="e.g. React.js" class="form-input">
+        </div>
+        <div>
+          <label style="display: block; font-size: 0.8rem; text-transform: uppercase; color: var(--text-secondary); margin-bottom: 6px;">Icon / Abbreviation</label>
+          <input type="text" id="new-tool-icon" required placeholder="e.g. ⚛ or R" class="form-input">
+        </div>
+        <div style="display: flex; justify-content: flex-end; gap: 12px; margin-top: 10px;">
+          <button type="button" class="btn btn-secondary" onclick="document.getElementById('add-tool-modal').classList.remove('active')">Cancel</button>
+          <button type="submit" class="btn btn-primary">Add Tool</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-msg" class="toast-msg">Copied!</div>
+
+  <!-- JS Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
